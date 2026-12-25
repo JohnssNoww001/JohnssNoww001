@@ -5,15 +5,15 @@
 ### Hey, I’m Ayman 👋
 CSE student who likes building software that lives on your desktop.
 
-<a href="https://github.com/JohnssNoww001/Chromeshop"><img src="./icons/chromeshop.png" width="56" height="56" alt="Chromeshop" title="Chromeshop"></a>
+<a href="https://github.com/JohnssNoww001/Chromeshop"><img src="./chromeshop.png" width="56" height="56" alt="Chromeshop" title="Chromeshop"></a>
 &nbsp;
-<a href="https://github.com/JohnssNoww001/Airmouse"><img src="./icons/airmouse.png" width="56" height="56" alt="AirMouse" title="AirMouse"></a>
+<a href="https://github.com/JohnssNoww001/Airmouse"><img src="./airmouse.png" width="56" height="56" alt="AirMouse" title="AirMouse"></a>
 &nbsp;
-<a href="https://github.com/JohnssNoww001/Photon-Wallpapers"><img src="./icons/photon.png" width="56" height="56" alt="Photon Wallpapers" title="Photon Wallpapers"></a>
+<a href="https://github.com/JohnssNoww001/Photon-Wallpapers"><img src="./photon.png" width="56" height="56" alt="Photon Wallpapers" title="Photon Wallpapers"></a>
 &nbsp;
-<a href="https://github.com/JohnssNoww001/SilkSave"><img src="./icons/silksave.png" width="56" height="56" alt="SilkSave" title="SilkSave"></a>
+<a href="https://github.com/JohnssNoww001/SilkSave"><img src="./silksave.png" width="56" height="56" alt="SilkSave" title="SilkSave"></a>
 &nbsp;
-<a href="https://github.com/JohnssNoww001/SoniX"><img src="./icons/sonix.png" width="56" height="56" alt="SoniX" title="SoniX"></a>
+<a href="https://github.com/JohnssNoww001/SoniX"><img src="./sonix.png" width="56" height="56" alt="SoniX" title="SoniX"></a>
 
 <sub>Click an icon to open the app</sub>
 
